@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dla Ciebie ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ekran logowania -->
+    <div id="loginScreen" class="login-screen">
+        <div class="login-container">
+            <div class="heart-animation">💕</div>
+            <h1>Witaj Myszko</h1>
+            <p class="subtitle">Wprowadź hasło, aby zobaczyć niespodziankę</p>
+            <form id="loginForm" class="login-form">
+                <input 
+                    type="password" 
+                    id="passwordInput" 
+                    placeholder="Wprowadź hasło..." 
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" class="btn-enter">Wejdź ❤️</button>
+            </form>
+            <p id="errorMessage" class="error-message"></p>
+        </div>
+    </div>
+
+    <!-- Główna strona -->
+    <div id="mainContent" class="main-content hidden">
+        <div class="stars"></div>
+        <div class="hearts-container"></div>
+        <div class="particles-container" id="particlesContainer"></div>
+        
+        <header class="header">
+            <h1 class="main-title">Dla Ciebie Moja Myszko 💕</h1>
+            <p class="main-subtitle">Każda chwila z Tobą jest wyjątkowa</p>
+            <div class="counter-section">
+                <div class="counter-card">
+                    <div class="counter-number" id="daysTogether">0</div>
+                    <div class="counter-label">Dni razem ❤️</div>
+                </div>
+            </div>
+            <div class="anniversary-section">
+                <h2 class="anniversary-title">Do naszej pierwszej rocznicy 💖</h2>
+                <div class="anniversary-countdown">
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="anniversaryDays">0</div>
+                        <div class="countdown-label">Dni</div>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="anniversaryHours">0</div>
+                        <div class="countdown-label">Godzin</div>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="anniversaryMinutes">0</div>
+                        <div class="countdown-label">Minut</div>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="anniversarySeconds">0</div>
+                        <div class="countdown-label">Sekund</div>
+                    </div>
+                </div>
+                <p class="anniversary-date">14 lutego 2026 💝</p>
+            </div>
+        </header>
+
+        <main class="content">
+            <section class="message-section">
+                <div class="message-card">
+                    <h2>💖 Moja Najdroższa Myszko 💖</h2>
+                    <p>
+                        Ta strona to moja miłość do Ciebie w formie cyfrowej. 
+                        Każde zdjęcie, każdy film to fragment naszej historii, 
+                        który sprawia, że moje serce bije szybciej.
+                    </p>
+                    <p>
+                        Dziękuję za każdą sekundę spędzoną razem, za każdy uśmiech, 
+                        za każdą chwilę, która czyni moje życie piękniejszym. 
+                        Jesteś moim całym światem. ❤️
+                    </p>
+                </div>
+            </section>
+
+            <section class="why-love-section">
+                <h2 class="section-title">Dlaczego Cię Kocham 💖</h2>
+                <div class="reasons-grid" id="reasonsGrid">
+                    <div class="reason-card" data-reason="1">
+                        <div class="reason-icon">✨</div>
+                        <h3>Twój Uśmiech</h3>
+                        <p>Gdy się uśmiechasz, cały świat staje się piękniejszy</p>
+                    </div>
+                    <div class="reason-card" data-reason="2">
+                        <div class="reason-icon">🌟</div>
+                        <h3>Twoja Osobowość</h3>
+                        <p>Jesteś wyjątkowa w każdym dniu</p>
+                    </div>
+                    <div class="reason-card" data-reason="3">
+                        <div class="reason-icon">💫</div>
+                        <h3>Twoje Serce</h3>
+                        <p>Masz najpiękniejsze serce na świecie</p>
+                    </div>
+                    <div class="reason-card" data-reason="4">
+                        <div class="reason-icon">🌙</div>
+                        <h3>Nasze Chwile</h3>
+                        <p>Każda chwila z Tobą jest magiczna</p>
+                    </div>
+                    <div class="reason-card" data-reason="5">
+                        <div class="reason-icon">🎀</div>
+                        <h3>Twoja Troska</h3>
+                        <p>Dziękuję za każdy gest i każdą myśl</p>
+                    </div>
+                    <div class="reason-card" data-reason="6">
+                        <div class="reason-icon">🦋</div>
+                        <h3>Jesteś Moim Światem</h3>
+                        <p>Bez Ciebie nic nie ma sensu</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="photos-section">
+                <h2 class="section-title">Nasze Wspomnienia 📸</h2>
+                <div class="photos-grid" id="photosGrid">
+                    <img src="1.jpg" alt="Nasze wspomnienie" class="photo-item">
+                    <img src="2.jpg" alt="Nasze wspomnienie" class="photo-item">
+                    <img src="3.jpg" alt="Nasze wspomnienie" class="photo-item">
+                </div>
+            </section>
+
+            <section class="videos-section">
+                <h2 class="section-title">Nasze Filmy 🎬</h2>
+                <div class="videos-grid" id="videosGrid">
+                    <video class="video-item" controls>
+                        <source src="4.mp4" type="video/mp4">
+                        Twoja przeglądarka nie obsługuje odtwarzania wideo.
+                    </video>
+                    <video class="video-item" controls>
+                        <source src="5.mp4" type="video/mp4">
+                        Twoja przeglądarka nie obsługuje odtwarzania wideo.
+                    </video>
+                    <video class="video-item" controls>
+                        <source src="3.mp4" type="video/mp4">
+                        Twoja przeglądarka nie obsługuje odtwarzania wideo.
+                    </video>
+                    <video class="video-item" controls autoplay loop muted playsinline preload="auto">
+                        <source src="6.mov" type="video/quicktime">
+                        <source src="6.mov" type="video/mp4">
+                        <source src="6.mov" type="video/x-m4v">
+                        Twoja przeglądarka nie obsługuje odtwarzania wideo.
+                    </video>
+                </div>
+            </section>
+
+            <section class="memories-section">
+                <h2 class="section-title">Nasze Wspomnienia 💭</h2>
+                <div class="memories-timeline">
+                    <div class="memory-item">
+                        <div class="memory-date">📅 14 Lutego 2025</div>
+                        <div class="memory-content">
+                            <h3>Początek naszej miłości</h3>
+                            <p>Ten dzień zmienił wszystko. Od tego momentu wiem, że chcę spędzić z Tobą resztę życia. Każda chwila z Tobą to największy dar. ❤️</p>
+                        </div>
+                    </div>
+                    <div class="memory-item">
+                        <div class="memory-date">💕 Każdy dzień razem</div>
+                        <div class="memory-content">
+                            <h3>Nasza codzienność</h3>
+                            <p>Każdy dzień z Tobą to nowa przygoda. Dziękuję za każdy uśmiech, za każdą rozmowę, za każdą chwilę, która czyni moje życie wyjątkowym. Kocham Cię! 💖</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="love-section">
+                <div class="love-card clickable-heart" id="mainHeart">
+                    <h2>💝</h2>
+                    <p class="love-text">Kocham Cię nieskończenie, moja Myszko</p>
+                    <p class="heart-hint">Kliknij serce! 💕</p>
+                </div>
+            </section>
+
+            <section class="quote-section">
+                <div class="quote-card">
+                    <div class="quote-icon">💌</div>
+                    <p class="quote-text" id="quoteText">"Miłość to nie patrzenie na siebie nawzajem, ale patrzenie razem w tym samym kierunku."</p>
+                    <p class="quote-author"></p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Z miłością dla Ciebie, moja Myszko ❤️</p>
+            <p class="footer-subtitle">Zawsze i na zawsze</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
